@@ -1,13 +1,13 @@
 {
   "webVersion": "2.6.1",
-  "webBuild": "20261210132309-ported",
-  "webBundleUrl": "web-bundle-v2.6.1-ported.zip",
-  "webBundleSha256": "037d82417c07976a54e6ab14b27f28f2fb710a3a31183a4d7330496dae040ae9",
-  "webBundleSize": 709665,
+  "webBuild": "20261210140514-ported2",
+  "webBundleUrl": "web-bundle-v2.6.1-ported2.zip",
+  "webBundleSha256": "555aee867f81a483434fff982287b3ff78fb0d2140aa5180973b768d7f4fc120",
+  "webBundleSize": 710118,
   "apkVersionCode": 165,
   "apkVersionName": "2.6.1",
   "minApkVersionCode": 157,
   "maxApkVersionCode": 999,
-  "notes": "官方2.6.1热更包+全部17处修复移植(悬浮窗兼容/状态条三胶囊/小手机超时与镜湖参数/流式接收/新连接)。需先装v2.6.1壳(165)。",
-  "updatedAt": "2026-12-10T13:23:09Z"
+  "notes": "官方2.6.1+全部修复移植(含恢复:MVU解析超时设置/状态条/耗时提示)。",
+  "updatedAt": "2026-12-10T14:05:14Z"
 }
