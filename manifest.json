@@ -1,12 +1,13 @@
-﻿{
-    "webVersion":  "2.6.1",
-    "webBuild":  "20261210150000-ported3",
-    "webBundleUrl":  "web-bundle-v2.6.1-ported3.zip",
-    "webBundleSha256":  "9040440d948fd6af021e47c90027cf867a4063bcd3110e5099cbdf748edceb1f",
-    "webBundleSize":  766708,
-    "apkVersionCode":  165,
-    "apkVersionName":  "2.6.1",
-    "minApkVersionCode":  157,
-    "maxApkVersionCode":  999,
-    "notes":  "全部修复移植v2.6.1+小手机重建+并发护栏"
+{
+  "webVersion": "2.6.1",
+  "webBuild": "20261210144457-ported3",
+  "webBundleUrl": "web-bundle-v2.6.1-ported3.zip",
+  "webBundleSha256": "80801b74e69359232a477ee39647532afa0ca96255155a3e8e59c6a7bc46e6a3",
+  "webBundleSize": 710103,
+  "apkVersionCode": 165,
+  "apkVersionName": "2.6.1",
+  "minApkVersionCode": 157,
+  "maxApkVersionCode": 999,
+  "notes": "所有请求(正文/MVU/小手机)统一走本地原生转发,消除CORS;含全部兼容修复与小手机设置。",
+  "updatedAt": "2026-12-10T14:44:57Z"
 }
