@@ -1,12 +1,12 @@
-{
-  "webVersion": "2.6.1",
-  "webBuild": "20261210150000-ported3",
-  "webBundleUrl": "v3/web-bundle-v2.6.1-ported3.zip",
-  "webBundleSha256": "9040440d948fd6af021e47c90027cf867a4063bcd3110e5099cbdf748edceb1f",
-  "webBundleSize": 766708,
-  "apkVersionCode": 165,
-  "apkVersionName": "2.6.1",
-  "minApkVersionCode": 157,
-  "maxApkVersionCode": 999,
-  "notes": "全部修复移植v2.6.1+小手机重建+并发护栏"
+﻿{
+    "webVersion":  "2.6.1",
+    "webBuild":  "20261210150000-ported3",
+    "webBundleUrl":  "web-bundle-v2.6.1-ported3.zip",
+    "webBundleSha256":  "9040440d948fd6af021e47c90027cf867a4063bcd3110e5099cbdf748edceb1f",
+    "webBundleSize":  766708,
+    "apkVersionCode":  165,
+    "apkVersionName":  "2.6.1",
+    "minApkVersionCode":  157,
+    "maxApkVersionCode":  999,
+    "notes":  "全部修复移植v2.6.1+小手机重建+并发护栏"
 }
