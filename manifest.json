@@ -1,6 +1,6 @@
 {
   "webVersion": "2.7.0",
-  "webBuild": "20261210151049-fix22",
+  "webBuild": "20261210151531-fix22",
   "webBundleUrl": "web-bundle-v2.7.0-fix22.zip",
   "webBundleSha256": "3db09ec25b7a66f834b69c07654bb25dca31154e89a87239ae8cdc65cbfd639b",
   "webBundleSize": 763946,
@@ -8,6 +8,6 @@
   "apkVersionName": "2.6.1",
   "minApkVersionCode": 151,
   "maxApkVersionCode": 999,
-  "notes": "22:03 正常状态原样恢复(=fix21字节级一致):正文/小手机/镜湖/MVU解析超时设置(默认300秒,可在API设置-MVU里改)全部在位。",
-  "updatedAt": "2026-12-10T15:10:49Z"
+  "notes": "22:03 正常状态原样恢复(=fix21)。MVU解析超时设置在:API设置-MVU区块-解析超时(秒),你数据里存的是60,改成300保存即生效。",
+  "updatedAt": "2026-12-10T15:15:31Z"
 }
