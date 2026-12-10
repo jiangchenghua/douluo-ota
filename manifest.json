@@ -1,12 +1,13 @@
-﻿{
-    "webVersion":  "2.7.0",
-    "webBuild":  "20261210150000-ported3",
-    "webBundleUrl":  "web-bundle-v2.6.1-ported3.zip",
-    "webBundleSha256":  "9040440d948fd6af021e47c90027cf867a4063bcd3110e5099cbdf748edceb1f",
-    "webBundleSize":  766708,
-    "apkVersionCode":  165,
-    "apkVersionName":  "2.6.1",
-    "minApkVersionCode":  157,
-    "maxApkVersionCode":  999,
-    "notes":  "全部修复移植v2.6.1+小手机重建+并发护栏"
+{
+  "webVersion": "2.7.0",
+  "webBuild": "20261210151049-fix22",
+  "webBundleUrl": "web-bundle-v2.7.0-fix22.zip",
+  "webBundleSha256": "3db09ec25b7a66f834b69c07654bb25dca31154e89a87239ae8cdc65cbfd639b",
+  "webBundleSize": 763946,
+  "apkVersionCode": 165,
+  "apkVersionName": "2.6.1",
+  "minApkVersionCode": 151,
+  "maxApkVersionCode": 999,
+  "notes": "22:03 正常状态原样恢复(=fix21字节级一致):正文/小手机/镜湖/MVU解析超时设置(默认300秒,可在API设置-MVU里改)全部在位。",
+  "updatedAt": "2026-12-10T15:10:49Z"
 }
