@@ -1,0 +1,13 @@
+{
+  "webVersion": "2.6.1",
+  "webBuild": "20261210132309-ported",
+  "webBundleUrl": "web-bundle-v2.6.1-ported.zip",
+  "webBundleSha256": "037d82417c07976a54e6ab14b27f28f2fb710a3a31183a4d7330496dae040ae9",
+  "webBundleSize": 709665,
+  "apkVersionCode": 165,
+  "apkVersionName": "2.6.1",
+  "minApkVersionCode": 157,
+  "maxApkVersionCode": 999,
+  "notes": "官方2.6.1热更包+全部17处修复移植(悬浮窗兼容/状态条三胶囊/小手机超时与镜湖参数/流式接收/新连接)。需先装v2.6.1壳(165)。",
+  "updatedAt": "2026-12-10T13:23:09Z"
+}
