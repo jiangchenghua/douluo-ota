@@ -1,13 +1,12 @@
 ﻿{
     "webVersion":  "2.6.1",
-    "webBuild":  "20261210140514-ported2",
-    "webBundleUrl":  "web-bundle-v2.6.1-ported2-2b9fdaf5e971514de45941f339f3eb0993ae7a05.zip",
-    "webBundleSha256":  "25b92ffd2b40075d5ca03e30eb5bd9583de2354c91b6c9584dc1e47ed216633c",
-    "webBundleSize":  712709,
+    "webBuild":  "20261210150000-ported3",
+    "webBundleUrl":  "web-bundle-v2.6.1-ported3.zip",
+    "webBundleSha256":  "9040440d948fd6af021e47c90027cf867a4063bcd3110e5099cbdf748edceb1f",
+    "webBundleSize":  766708,
     "apkVersionCode":  165,
     "apkVersionName":  "2.6.1",
     "minApkVersionCode":  157,
     "maxApkVersionCode":  999,
-    "notes":  "官方2.6.1+全部修复移植(含恢复:MVU解析超时设置/状态条/耗时提示)。",
-    "updatedAt":  "2026-12-10T14:05:14Z"
+    "notes":  "全部修复移植v2.6.1+小手机重建+并发护栏"
 }
